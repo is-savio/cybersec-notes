@@ -5,6 +5,10 @@ types of distros-
   2) slow and planned updates
 
 debian-known for it stability
-![alt text](image-1.png) --- *branch model of debian*
+-![alt text](image-1.png) --- *branch model of debian*
+-package in .deb and package management using APT tools
+
+
+
 
 
