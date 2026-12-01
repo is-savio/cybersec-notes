@@ -25,7 +25,7 @@ info: a commmand checks both arguments and stdin
 
 pipe and tee
 --pipe operator | connects the stdout of the left command to the stdin of right command
---tee command is used to copy the contents received to a file as well as send it to stdout for the next command
+--tee command is used to copy the contents received to a file as well as send it to stdout stream for the next command
 -- tee can be used to save inteermediate data between the pipeline processes to a file.
 
 
@@ -34,4 +34,5 @@ env variables
 -- it can contain important info and credentials regarding a session.
 ![alt text](image-4.png)  
 export keyword ensures that parent env variables are passed onto children process also.
-for future/new login sessions to get ur old env variables save it in ~/.bashrc
+
+-for future/new login sessions to get ur old env variables save it in ~/.bashrc

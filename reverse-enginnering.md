@@ -9,3 +9,5 @@ elf file
 for execution only tthe program headers are necesarry the below(section headers) is not necesarry.
 ![alt text](image-6.png)
 
+
+
